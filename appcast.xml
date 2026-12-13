@@ -6,6 +6,45 @@
         <description>Target Trace update feed</description>
         <language>en</language>
         <item>
+            <title>2.0</title>
+            <pubDate>Mon, 14 Dec 2026 08:49:48 +1100</pubDate>
+            <sparkle:version>15</sparkle:version>
+            <sparkle:shortVersionString>2.0</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>14.6</sparkle:minimumSystemVersion>
+            <description><![CDATA[
+<p style="font-weight:600;margin:12px 0 6px">What's New</p>
+<ul>
+<li style="margin-bottom:6px">Virtual EQ: try EQ on your Smaart saved traces against a target before you touch the desk</li>
+<li style="margin-bottom:6px">Auto EQ fits PEQ filters or a GEQ to bring a trace onto your target, and marks the better of Boost+Cut or Cut Only</li>
+<li style="margin-bottom:6px">Drag a filter on the Virtual EQ graph to move it, hold Shift to change its width, or right-click it to copy, paste or remove it</li>
+<li style="margin-bottom:6px">Check and Average: pick Smaart traces and make one average that leaves out the bad ones and shows the average coherence</li>
+<li style="margin-bottom:6px">Copy and paste a whole EQ, or one filter, between traces</li>
+<li style="margin-bottom:6px">Trace to Editor turns a trace, with or without its EQ, into a target curve</li>
+<li style="margin-bottom:6px">EQ Models fit the EQ to Yamaha, A&amp;H or LA, with LA's four FIR bands</li>
+<li style="margin-bottom:6px">Live Trace in Virtual EQ shows a live TF from Smaart, to check the EQ once it is on the desk</li>
+<li style="margin-bottom:6px">Floating Trace: pick the trace colour, and Scale goes up to 48 dB</li>
+<li style="margin-bottom:6px">Crossover preset: a Sub or Tops starting curve at your crossover frequency</li>
+<li style="margin-bottom:6px">Squeeze and Stretch narrow or widen part of a curve, Smooth works on the points you select, and Option-click Tilt or Bend steps 2 dB</li>
+<li style="margin-bottom:6px">Overlay Offset goes from -36 to +36 dB and takes a typed value</li>
+<li style="margin-bottom:6px">Rename a Saved Traces folder without opening Smaart</li>
+<li style="margin-bottom:6px">Make Level Stack: right-click an RTA curve to save it at several SPL levels in one go</li>
+<li style="margin-bottom:6px">Undo and Redo in the Edit menu</li>
+<li style="margin-bottom:6px">The curve name sits at the top of the right sidebar</li>
+</ul>
+<p style="font-weight:600;margin:12px 0 6px">Fixes</p>
+<ul>
+<li style="margin-bottom:6px">Option-left and right no longer push points past the points beside them</li>
+<li style="margin-bottom:6px">The pencil draws exactly where you put it, also zoomed right in</li>
+<li style="margin-bottom:6px">Curve names on the graph stack instead of printing over each other</li>
+</ul>
+<p style="font-weight:600;margin:12px 0 6px">Known Issues</p>
+<ul>
+<li style="margin-bottom:6px">With the same trace open in two Virtual EQ windows, changes made in one window can be lost when you click that trace in the other</li>
+</ul>
+            ]]></description>
+            <enclosure url="https://github.com/BSKapps/targettrace-updates/releases/download/v2.0/Target.Trace.2.0.zip" length="6492891" type="application/octet-stream" sparkle:edSignature="iRUTBaU6NgHK3qoLFiVfvo0Uvg5hNAv8JjtDeifBIIXCU3fIPWviAWJR3sd0b0yJO4WuyMx52uG6/2NbIT/DDQ=="/>
+        </item>
+        <item>
             <title>1.7.1</title>
             <pubDate>Sun, 08 Nov 2026 15:07:44 +1100</pubDate>
             <sparkle:version>14</sparkle:version>
